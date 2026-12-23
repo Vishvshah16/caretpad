@@ -30,6 +30,7 @@ Needs macOS 13 or later and a Mac with Apple silicon (M1 or newer).
 - Encoding and line ending conversion
 - Settings for the font, tabs or spaces, and new files; custom shortcuts, also for saved macros
 - Seven color themes, in light and dark
+- Quick Open for files, and a command palette for everything in the menus
 - Folder sidebar and split view, both remembered between launches
 - Macros: record, replay, repeat until the end of the file, and save
 - Compare two files side by side, or a file with its saved or committed version
@@ -41,6 +42,11 @@ Needs macOS 13 or later and a Mac with Apple silicon (M1 or newer).
 - Monitoring (`tail -f`) for log files
 - Auto-indent, and automatic closing of brackets and quotes
 - Format and compress JSON (Control+Option+Shift+M and C)
+
+## Updates
+
+Once a day, Caretpad asks GitHub for the newest version number and shows a note in the status bar if there is one. It sends nothing
+about you or your files, and never installs anything by itself. You can turn this off in Settings → Editing.
 
 ## License
 
