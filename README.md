@@ -19,6 +19,7 @@ Needs macOS 13 or later and a Mac with Apple silicon (M1 or newer).
 
 - Tabs, open/save, and saves that preserve each file's encoding and line endings
 - Open tabs, including unsaved ones, come back after quitting or a crash
+- Local history: compare with or go back to earlier saves of a file
 - Code folding
 - Column selection, several cursors at once, and a Column Editor for text and numbers
 - A built-in terminal for each open file, with clickable errors
@@ -31,7 +32,9 @@ Needs macOS 13 or later and a Mac with Apple silicon (M1 or newer).
 - Settings for the font, tabs or spaces, and new files; custom shortcuts, also for saved macros
 - Seven color themes, in light and dark
 - Quick Open for files, and a command palette for everything in the menus
-- Folder sidebar and split view, both remembered between launches
+- Folder sidebar, where you can create, rename, move and delete files
+- Split view
+- Print, or save as PDF, with colors and line numbers
 - Macros: record, replay, repeat until the end of the file, and save
 - Compare two files side by side, or a file with its saved or committed version
 - Function List and Document Map
@@ -47,6 +50,15 @@ Needs macOS 13 or later and a Mac with Apple silicon (M1 or newer).
 
 Once a day, Caretpad asks GitHub for the newest version number and shows a note in the status bar if there is one. It sends nothing
 about you or your files, and never installs anything by itself. You can turn this off in Settings → Editing.
+
+## Local history
+
+Caretpad keeps earlier versions of the files you save for 90 days, in a private folder on your Mac. They are never sent anywhere. You can
+delete them or turn this off in Settings → Editing.
+
+## Report a problem
+
+Choose Help → Report a Problem in Caretpad, or use the [Issues](https://github.com/Vishvshah16/caretpad/issues) page. You need a free GitHub account.
 
 ## License
 
