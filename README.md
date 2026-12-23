@@ -3,7 +3,15 @@
 A native macOS text and code editor inspired by Notepad++.
 Not affiliated with or endorsed by Notepad++.
 
-Version 1.2 has:
+## Install
+
+1. Download the `.pkg` file from the [latest release](https://github.com/Vishvshah16/caretpad/releases/latest).
+2. Open it and follow the steps.
+3. If macOS blocks it, open System Settings → Privacy & Security, scroll down and click **Open Anyway**.
+
+Needs macOS 13 or later and a Mac with Apple silicon (M1 or newer).
+
+## Features
 
 - Tabs, open/save, and saves that preserve each file's encoding and line endings
 - Open tabs, including unsaved ones, come back after quitting or a crash
@@ -29,26 +37,6 @@ Version 1.2 has:
 - Monitoring (`tail -f`) for log files
 - Auto-indent, and automatic closing of brackets and quotes
 - Format and compress JSON (Control+Option+Shift+M and C)
-
-## Build
-
-Needs macOS 13 or later and the Swift 6 Command Line Tools (Xcode is not required).
-
-```sh
-./scripts/build-app.sh   # creates dist/Caretpad.app
-./scripts/make-dmg.sh    # packages it as dist/Caretpad-<version>.dmg
-./scripts/make-pkg.sh    # packages it as dist/Caretpad-<version>.pkg, a double-click installer
-./scripts/test.sh        # runs the tests
-```
-
-The build is signed ad hoc, for local use only.
-
-## Layout
-
-- `Sources/Caretpad`: the AppKit app
-- `Sources/CaretpadCore`: encodings, line endings and language definitions
-- `Sources/CLexillaShim`: C wrapper for creating Lexilla lexers from Swift
-- `Vendor`: Scintilla and Lexilla sources
 
 ## License
 
