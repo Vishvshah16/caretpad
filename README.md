@@ -5,9 +5,13 @@ Not affiliated with or endorsed by Notepad++.
 
 ## Install
 
-1. Download the `.pkg` file from the [latest release](https://github.com/Vishvshah16/caretpad/releases/latest).
-2. Open it and follow the steps.
-3. If macOS blocks it, open System Settings → Privacy & Security, scroll down and click **Open Anyway**.
+1. Download the `.pkg` file from the [latest release](https://github.com/Vishvshah16/caretpad/releases/latest) and open it.
+2. macOS will say it can't verify the file, because Caretpad isn't registered with Apple yet. Click **Done**, not Move to Trash.
+3. Open **System Settings → Privacy & Security** and scroll down to **Security**.
+4. Next to the message about Caretpad, click **Open Anyway**. Confirm, and enter your Mac password if asked.
+5. Follow the installer, then open Caretpad from your Applications folder.
+
+If you don't see **Open Anyway**, open the `.pkg` file again and go back to Settings. The button only shows for about an hour.
 
 Needs macOS 13 or later and a Mac with Apple silicon (M1 or newer).
 
